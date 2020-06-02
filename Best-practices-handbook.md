@@ -11,3 +11,15 @@ if (page.title === 'Homepage')
 if (page.pathname === "")
   hideSidebar();
 ```
+
+**Good**
+```
+if (page.originalPath === "documentation")
+  addDocumentations();
+```
+
+**Good**
+```
+if (!page.showSidebar)
+  hideSidebar();
+```
