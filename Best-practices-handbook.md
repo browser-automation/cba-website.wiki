@@ -1,4 +1,4 @@
-## Avoid using `page.title` for constructing theme layouts.
+## Avoid `page.title` for layouting.
 
 **Bad**
 ```
