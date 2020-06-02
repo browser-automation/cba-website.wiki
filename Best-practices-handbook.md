@@ -1,0 +1,1 @@
+- Avoid using `page.title` for constructing theme layouts.
